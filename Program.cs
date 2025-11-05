@@ -9,10 +9,8 @@ class Program
         Console.Write("Введите натуральное число (n > 999): ");
         int n = Convert.ToInt32(Console.ReadLine());
 
-        // находим количество сотен
         int hundreds = (n / 100) % 10;
 
-        // находим количество тысяч
         int thousands = (n / 1000) % 10;
 
         Console.WriteLine("Число сотен = " + hundreds);

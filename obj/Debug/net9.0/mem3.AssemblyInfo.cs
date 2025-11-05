@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mem3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d712823d1a1e36186ce26b0db52927453bc24897")]
 [assembly: System.Reflection.AssemblyProductAttribute("mem3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mem3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
